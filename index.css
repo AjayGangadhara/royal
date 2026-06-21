@@ -1,0 +1,88 @@
+.bg{
+    background-color: whitesmoke;
+}
+.head{
+    background-color: navy;
+    text-align: center;
+    color: white;
+}
+.luxury{
+    text-align: center;
+}
+.btn
+{
+ background-color:white;
+text-align: center;
+border: white; 
+color: navy;
+}
+.but
+{
+text-align: center;
+color: red;
+border: white; 
+background-color:white;
+}
+.over
+{
+    color: navy;
+}
+.bgg
+{
+    background-color: white;
+}
+.r 
+{
+    color: darkgreen;
+    text-align: center;
+}
+.b
+{
+    
+    text-align: center;
+}
+.pic{
+    width: 200px;
+    border-radius: 20px;
+}
+.c 
+{
+    color: green;
+}
+.butto
+{
+    text-align: center;
+    background-color: white;
+    border: white;
+    color: blueviolet;
+    text-underline-position: below;
+    
+}
+.f
+{
+    
+    text-align:center
+    
+}
+.gg
+{
+    text-align: left;
+}
+.room
+{
+    color: navy;
+}
+.aj
+{
+    text-align: left;
+}
+.ro
+{
+    color: navy;
+}
+.op
+{
+    background-color:white;
+    border:white ;
+    color: blueviolet;
+}
